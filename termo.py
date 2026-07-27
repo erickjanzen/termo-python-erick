@@ -1,7 +1,7 @@
 import random
 
 
-with open ('palavras.txt', 'r', encoding='utf-8') as arquivo:
+with open ('dist/palavras.txt', 'r', encoding='utf-8') as arquivo:
         palavras = arquivo.read().splitlines()
 
 # read() lê as palavras que estao no arquivo e transformam em uma string
